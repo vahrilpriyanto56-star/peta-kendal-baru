@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peta Kesehatan Kabupaten Kendal 2025</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#beranda">
+    <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><rect width="24" height="24" rx="7" fill="#0e7c7b"/><path d="M10 5h4v5h5v4h-5v5h-4v-5H5v-4h5z" fill="#fff"/></svg>
+    <span>Peta Kesehatan Kabupaten Kendal</span>
+  </a>
+  <nav aria-label="Menu utama">
+    <a href="#beranda" data-page="beranda">Beranda</a>
+    <a href="#peta" data-page="peta">Peta</a>
+    <a href="#data" data-page="data">Data</a>
+    <a href="#ketimpangan" data-page="ketimpangan">Ketimpangan</a>
+    <a href="#tentang" data-page="tentang">Tentang</a>
+  </nav>
+</header>
+
+<main>
+  <section id="beranda" class="page">
+    <div class="hero">
+      <div class="wrap">
+        <h1>Di mana tenaga dan fasilitas kesehatan Kendal berada?</h1>
+        <p class="lead">Peta tematik 20 kecamatan tahun 2025: perawat, bidan, tenaga kefarmasian, tenaga gizi, dokter, rumah sakit, Puskesmas, dan Posyandu.</p>
+        <a class="btn" href="#peta">Buka peta</a>
+        <svg class="pulse" viewBox="0 0 600 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 38H170l14-26 18 54 16-40 10 12H600"/></svg>
+      </div>
+    </div>
+    <div class="wrap">
+      <dl class="stats" id="stats"></dl>
+      <h2>Temuan utama</h2>
+      <ul class="finds" id="finds"></ul>
+    </div>
+  </section>
+
+  <section id="peta" class="page">
+    <iframe class="mapFrame" src="webgis/index.html" title="Peta tematik tenaga dan fasilitas kesehatan Kabupaten Kendal" loading="lazy"></iframe>
+  </section>
+
+  <section id="data" class="page">
+    <div class="wrap">
+      <h2>Data per kecamatan</h2>
+      <input type="search" id="cari" placeholder="Cari kecamatan" aria-label="Cari kecamatan">
+      <div class="scroll"><table id="tabel"></table></div>
+      <h2>Total tenaga kesehatan per kecamatan</h2>
+      <div id="bars" class="bars"></div>
+    </div>
+  </section>
+
+  <section id="ketimpangan" class="page">
+    <div class="wrap">
+      <h2>Ketimpangan fasilitas dan tenaga kesehatan</h2>
+      <p class="note">Membandingkan jumlah fasilitas (rumah sakit + Puskesmas) dengan jumlah tenaga kesehatan di tiap kecamatan. Posyandu tidak dihitung karena dijalankan kader masyarakat.</p>
+      <dl class="stats flat" id="kstats"></dl>
+      <ul class="finds" id="kfinds"></ul>
+      <h2>Selisih pangsa tenaga dan fasilitas</h2>
+      <p class="note">Pangsa tenaga dikurangi pangsa fasilitas (poin persentase). Positif: kecamatan menampung tenaga lebih banyak daripada porsi fasilitasnya. Negatif: fasilitas relatif kurang terisi tenaga.</p>
+      <div id="kbars" class="dbars"></div>
+      <h2>Tabel rinci</h2>
+      <div class="scroll"><table id="ktabel"></table></div>
+      <p class="note">Angka tenaga tidak mencakup praktik mandiri dan klinik swasta, sehingga rasio hanya indikator kasar.</p>
+    </div>
+  </section>
+
+  <section id="tentang" class="page">
+    <div class="wrap narrow">
+      <h2>Tentang project</h2>
+      <p>Project Akhir Mata Kuliah Sistem Informasi Geografis, Program Studi Informatika, Universitas PGRI Semarang. Data non spasial berasal dari tabel statistik BPS Kabupaten Kendal; batas wilayah dari shapefile Batas Kecamatan (AR) Edisi Juli 2026 (LapakGIS.com).</p>
+      <h2>Dibuat Oleh:</h2>
+      <p>Vahril Cahyo Eko Priyanto</p>
+      <p>24670059</p>
+      <p>Kelas: 5B</p>
+    </div>
+  </section>
+</main>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
